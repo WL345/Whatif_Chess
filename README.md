@@ -1,9 +1,25 @@
-# Whatif Chess
+# Chess What-If
 
-An experimental chess analysis project focused on exploring alternative moves and understanding chess positions.
+A chess analysis website for trying out "what if" moves and understanding why moves are good or bad.
 
-The goal is to create a tool that lets users explore different possibilities in a chess game, see how moves affect a position, and better understand why certain moves are stronger than others. The project is intended to incorporate chess engine analysis alongside AI-generated explanations.
+This is still a work in progress. It's a side project and not a main focus right now, so some things may be unfinished or rough, and updates may be slow.
 
-**Status:** Work in progress.
+## What works so far
 
-This is a personal side project that I'm still experimenting with and developing. It is not currently a primary focus, so development may be inconsistent and features are subject to change.
+- Importing games and positions with PGN or FEN
+- Move explanations
+
+## Built with
+
+React, TypeScript, Vite, chess.js and Stockfish (WebAssembly).
+
+## Running it locally
+
+You'll need [Node.js](https://nodejs.org/) installed.
+
+```
+npm install
+npm run dev
+```
+
+Then open the local address shown in the terminal.
